@@ -1,0 +1,48 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build directories
+dist/
+build/
+**/dist/
+**/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Laravel / PHP
+Backend/vendor/
+Backend/storage/
+Backend/bootstrap/cache/
+backend/vendor/
+backend/storage/
+backend/bootstrap/cache/
+Backend/.env
+Backend/.env.*
+backend/.env
+backend/.env.*
+
+# PHPStorm / IDE
+.idea/
+
+# PHPUnit
+.phpunit.result.cache
+
+# Environment files
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
